@@ -279,7 +279,7 @@ export const catalog: CatalogSnapshot = {
       title: "The Doctrine of Faith",
       subtitle: "The Gospel That Restores Our True Nature",
       description:
-        "Book I establishes faith as substance and underlying state, developing credence, image and likeness, divine nature, sonship, justification, heirship, oneness, and the image revealed in Christ. Ten chapters; full reading is reserved for entitled readers.",
+        "Book I establishes faith as hypostasis and pistis: faith as the substantial nature and state of the person, and credence developed through acceptance into the state of God's children. Part I lays the foundation for the investigation of humanity's nature by Design.",
       authors: [achu],
       contributors: [],
       publisher: BRAND.publications,
@@ -300,7 +300,7 @@ export const catalog: CatalogSnapshot = {
       accessLevel: "entitled",
       previewChapterIds: ["ch-faith-1"],
       productId: "product-doctrine-of-faith",
-      chapterCount: 10,
+      chapterCount: 2,
     },
     {
       id: "book-doctrine-of-baptism",
