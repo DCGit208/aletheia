@@ -26,6 +26,14 @@ The governing thesis is:
 
 > **Faith is our state by Design.**
 
+The author's culminating doctrinal statement must stand beside that thesis, not be hidden inside a later explanatory section:
+
+> **The doctrine of faith is the doctrine of our actual nature.**
+>
+> **Genesis 1:26–28 / 2 Peter 1:4**
+
+These are complementary formulations of the book's governing direction. “Faith is our state by Design” states the thesis in its concise form. “The doctrine of faith is the doctrine of our actual nature” states the central doctrinal consequence the author explicitly draws from the G5287 hierarchy, especially 2.A.1 and 2.B, and directs the investigation toward the scriptural witnesses named by the author.
+
 The book investigates faith not primarily as belief, opinion, religious conviction, an isolated act of believing, a confidence technique, a prayer method or a means of obtaining a desired outcome. It investigates faith in relation to the substantial nature, state and reality of the person.
 
 The central question is:
@@ -38,11 +46,57 @@ The book's governing progression is:
 
 The three Parts are one developing argument:
 
-- **Part I — Faith:** establish the lexical and epistemological foundation.
-- **Part II — Nature:** investigate the nature that the foundation of Part I brings into view.
+- **Part I — Faith:** establish from the lexical and scriptural evidence what is being investigated, and why faith brings the question of the person's actual nature into view.
+- **Part II — Nature:** investigate the nature, original Design and participation in divine nature that Part I has made necessary to examine.
 - **Part III — Justified:** develop justification and redemption in relation to the restoration of God's Design and glory.
 
-The work must not become three disconnected collections of religious topics. Each Part must answer a question raised by the preceding Part and prepare the ground for the next.
+The work must not become three disconnected collections of religious topics. Each Part must answer a question raised by the preceding Part and prepare the ground for the next. The central proposition governs the whole book, but each Part must respect its distinct responsibility: Part I establishes the question; Part II investigates the nature; Part III develops the restoration.
+
+## 2.1 The Central Doctrinal Proposition: The Doctrine of Faith Is the Doctrine of Our Actual Nature
+
+The author's concluding statement in the original notes is not a passing comment or a secondary application. It is the doctrinal destination toward which the instructions concerning G5287 are directed:
+
+> **“the doctrine of faith is the doctrine of our actual nature”**
+>
+> **Genesis 1:26–28 / 2 Peter 1:4**
+
+This proposition must be made visible to the reader and must govern the development of Book I. It is rooted in the two lexical dimensions the author specifically identifies:
+
+- **G5287, 2.A.1 — “a substance, real being.”** This directs the investigation toward actual existence and real being.
+- **G5287, 2.B — “the substantial quality, nature, of a person or thing.”** This directs the investigation toward the substantial quality or nature that characterizes a person or thing.
+
+The two dimensions are connected but distinct. The first raises the question of real being; the second explicitly brings the question of nature into the lexical discussion. Together, they explain why the author insists that faith is not merely something a person does, activates or possesses as a religious instrument. The investigation concerns faith in relation to who the person is: the author's expression “the real you.”
+
+### The scriptural relationship the proposition requires
+
+The author names Genesis 1:26–28 and 2 Peter 1:4 together. Their roles must be explained, not merely listed:
+
+1. **Genesis 1:26–28 — creation and original Design.** The passage records God's purpose to make humanity in His image and likeness, the creation of humanity, and the blessing and commission concerning fruitfulness and dominion. It supplies the creation witness for the author's question about humanity's actual nature by Design.
+2. **2 Peter 1:4 — participation in divine nature.** Peter speaks explicitly of becoming partakers of the divine nature. The verse must be read within 2 Peter 1:2–8, not detached from its surrounding references to divine power, knowledge, promises, escape from corruption, and the qualities Peter urges believers to develop.
+
+The two passages are not identical statements and must not be made to say the same thing. Genesis supplies the creation and Design witness; Peter supplies the explicit participation-in-divine-nature witness. The book must develop why the author brings them together in investigating the actual nature of the human person.
+
+### The relationship to the 2015 Aletheia source
+
+The 2015 *Aletheia Libraries 1* leaflet supplies a related but distinct doctrinal line. Under “Faith toward God” and Hebrews 6:1, it identifies *pistis* as “credence” and states: “Faith essentially defines our state as children of God.” It connects credence with acceptance (true nature), espousal/adoption as Sons of God, and oneness with God; it then relates acceptance or approval to humanity's true nature from creation, naming Genesis 1:26–27, 2 Peter 1:4 and Psalm 82:6. The leaflet proceeds to Romans 3:23–24, coming short of glory, justification, redemption, righteousness, heirship and oneness.
+
+This material must be preserved accurately and developed in its proper place. It is a *pistis*/state/acceptance/Sonship line of testimony from the Aletheia source; it is not a *hypostasis* word study and must not be represented as one. The G5287 evidence in Chapter 1 and the *pistis* material in Chapter 2 are distinct lexical contributions that converge within the author's larger doctrinal argument. The relationship must be explained without treating the Greek terms as interchangeable.
+
+### How the proposition governs the three Parts
+
+- **Part I — Faith** establishes the lexical and scriptural foundation for investigating faith in relation to real being, substantial nature and the state of God's children. Chapter 1 gives special attention to *hypostasis*, 2.A.1 and 2.B; Chapter 2 develops the distinct contribution of *pistis*, credence, acceptance and state.
+- **Part II — Nature** undertakes the fuller investigation of the nature and Design that Part I brings into view: creation in God's image and likeness, participation in divine nature, and the scriptural inquiry into the faith/state of God and humanity.
+- **Part III — Justified** investigates coming short of glory, justification and redemption in relation to the restoration of the nature and Design developed in the preceding Parts, leading toward the book's treatment of oneness and glory.
+
+Chapter 1 must therefore make the nature question unavoidable, but it must not consume Part II's fuller investigation. Chapter 2 must add its distinct *pistis* contribution rather than repeat Chapter 1. Part III must not become a detached treatment of religious terms; it must answer the restoration question raised by the whole argument.
+
+### Evidence and doctrinal synthesis must remain distinguishable
+
+The lexical entry is evidence for the meanings and hierarchy it actually supplies. Genesis and 2 Peter are scriptural witnesses with their own wording and contexts. The statement that the doctrine of faith is the doctrine of our actual nature is the author's doctrinal synthesis, developed through these lexical and scriptural lines across the book. Do not falsely attribute the entire doctrinal conclusion to the grammar of one Greek word or to either biblical passage in isolation. Equally, do not weaken the author's conclusion into a tentative aside. State it clearly, then show the reader how the evidence and the cumulative scriptural argument support its development.
+
+This proposition is not a slogan to be repeated mechanically. It is the controlling question that must shape the selection, arrangement, explanation and relationship of the material throughout Book I.
+
+---
 
 # 3. The author's expectations, reproduced as governing instructions
 
@@ -712,9 +766,11 @@ Examine *hypo* and *histēmi*. Develop the supplied meanings of under, by, placi
 
 Develop “a substance, real being” as a central argument. Investigate faith as identity and real being, not simply as an activity performed by a person. Explain what “the real human being” means in the author's framework and why this leads beyond the fallen condition to the human being in God's original Design. Keep lexical definition, scriptural testimony and doctrinal synthesis distinguishable.
 
-### Movement 4 — Substantial quality and nature: 2.B
+### Movement 4 — The central doctrinal proposition: substantial quality and nature, 2.B
 
-Give the nature definition its full weight. Establish why the doctrine of faith is an investigation of the actual nature of the person. Introduce Genesis 1:26–28 and 2 Peter 1:4 as essential scriptural testimony. Explain why these passages are necessary to the investigation without prematurely taking over Part II.
+Give the nature definition its full weight. State and develop the author's central proposition: **the doctrine of faith is the doctrine of our actual nature**. Show why the wording “the substantial quality, nature, of a person or thing” makes the actual nature of the person central to the investigation. Connect this proposition to the author's description of faith as “who you are” and “your real you,” while explaining the specific referent of “real you” in the author's framework: humanity in God's image and likeness and the nature associated with participation in divine nature.
+
+Introduce Genesis 1:26–28 and 2 Peter 1:4 as the two essential scriptural witnesses named together by the author. Explain their distinct contributions—original Design and creation; participation in divine nature—and why they must be considered together. Chapter 1 establishes why these witnesses are essential and why the nature question cannot be avoided; Part II undertakes the fuller investigation. The proposition is the central doctrinal movement of Chapter 1, not a late application or a point deferred to Movement 8.
 
 ### Movement 5 — Character, establishment and steadfastness
 
@@ -1018,15 +1074,15 @@ These six questions are not an optional checklist to be mentioned and left unans
 
 The three Parts are not separate collections of teachings. They are one developing argument in which each Part raises, answers or prepares a question for the next.
 
-### Part I — Faith: establish what is being investigated
+### Part I — Faith: establish the central proposition and what is being investigated
 
-Part I must give the reader a proper understanding of faith before the book moves into the nature that faith defines. Chapter 1 investigates *hypostasis* and establishes the foundation, real-being and nature dimensions of the term. Chapter 2 investigates *pistis* and must not simply repeat Chapter 1 in different words. It must develop the distinct lexical and doctrinal contribution of *pistis*, beginning with the lexical direction of credence and its relationship to acceptance, acceptable state and nature. The reader should understand why faith is not merely the act of believing and why it essentially defines the state of the children of God.
+Part I must establish the author's central proposition without prematurely undertaking the full subject assigned to Part II. Chapter 1 investigates *hypostasis*, giving full weight to “a substance, real being” and “the substantial quality, nature, of a person or thing.” It must explicitly establish why the doctrine of faith is the doctrine of our actual nature and why Genesis 1:26–28 and 2 Peter 1:4 are essential witnesses to that investigation. Chapter 2 investigates *pistis* as a distinct term and develops the 2015 Aletheia source's progression from credence to acceptance, acceptable state and nature, including the statement that faith essentially defines our state as children of God and its connections with adoption, Sonship, heirship and oneness.
 
-These chapters establish the epistemological foundation for the rest of the book. Part I answers the prior question: what are we investigating when we speak of faith?
+These chapters establish the epistemological and doctrinal foundation for the rest of the book. Part I answers: what are we investigating when we speak of faith, and why does that investigation necessarily raise the question of our actual nature?
 
 ### Part II — Nature: investigate what that nature actually is
 
-Part II must not repeat Part I. Part I raises and establishes the nature question; Part II investigates it. The three scriptural premises identified in the governing framework are interconnected: creation and original Design; participation in divine nature; and the faith of God and our state.
+Part II must not repeat Part I. Part I establishes the central proposition and raises the nature question; Part II investigates what that nature actually is. It must return to the two foundational witnesses already introduced in Chapter 1 and develop them fully: creation and original Design in Genesis 1:26–28, and participation in divine nature in 2 Peter 1:4 within its context. It must then develop the related scriptural inquiry into the faith of God and our state.
 
 This is where Genesis, 2 Peter, Mark 11, 1 John 4 and John 17 receive their fuller treatment. The reader must understand the relationship between original Design, divine nature, the believer's present state and glory. The three premises must form a coherent doctrinal development. They must not automatically be turned into three separate chapters, nor should a chapter structure be imposed before the material and authorial approval justify it.
 
