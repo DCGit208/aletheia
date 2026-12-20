@@ -622,6 +622,232 @@ Part I establishes the knowledge foundation. Part II investigates nature and Des
 
 **The measure of success is not how many pages are produced or how forcefully a conclusion is stated. It is whether the reader has been led through accurate evidence, clear reasoning, profound scriptural engagement and accomplished writing to a genuinely deeper understanding of the Doctrine of Faith.**
 
+
+
+# 16. Preservation addendum — full explanatory and pedagogical depth of Author's Additional Guide Notes Version 2
+
+**This section is additive. It does not replace, abbreviate, summarize away or weaken any preceding instruction.** It exists because the Markdown reference must be at least as complete as the 18-page Word document, not merely more organized. The Word document's explanatory reasoning, teaching method, nine-movement Chapter 1 architecture, literary dimensions, examples of disconnected writing, failure analysis and practical controls are preserved and made explicit here. Where the same requirement appears elsewhere in this Markdown, the repetition is intentional reinforcement, not permission to omit its fuller explanation when applying it.
+
+## 16.1 The complete pedagogical purpose of the author's direction
+
+The author's instructions are not a request to add more Greek definitions to a chapter guide. They explain what kind of book this must become, what understanding it must give the reader, why previous writing failed, and how the entire development of the book must change.
+
+There are several connected but non-interchangeable levels:
+
+1. **The method of teaching is being corrected, not merely the content.** The reader must encounter the complete evidence in its supplied arrangement before receiving interpretation. The writer must not begin with a preferred conclusion, select supporting glosses, and distribute them through the chapter. The movement is from evidence to guided understanding, not from a pre-announced conclusion to definitions used as decoration.
+2. **Etymology must become a genuine knowledge foundation.** G5259 and G2476 are not incidental references. The compound is identified as formed from these roots, and their supplied entries contain a broad field of meanings that must be investigated in considerable detail. The reader should understand why the roots are being examined and what questions their meanings raise about foundation, establishment, stability, continuity, support, identity and character.
+3. **The author is identifying a particular understanding of faith.** G5287 is not being reduced to the single English gloss “substance.” The author gives particular weight to 2.A.1, “a substance, real being,” and 2.B, “the substantial quality, nature, of a person or thing.” These are connected but distinct dimensions and both require substantial exposition.
+4. **The question of faith is being connected to the question of the person.** The reader must confront the difference between using faith, expressing faith, exercising faith, and investigating faith as the person's underlying reality and identity. The phrase “real you” refers, within the author's framework, to the human being made in God's image and likeness and the nature associated with partaking of divine nature—not merely biological existence, psychological personality, acquired experience or the fallen condition.
+5. **Genesis 1:26–28 and 2 Peter 1:4 are foundational witnesses.** They are not decorative proof texts. Genesis addresses humanity's creation in God's image and likeness, blessing and dominion; 2 Peter addresses participation in divine nature in the context of divine power, promises, knowledge, escape from corruption and the qualities developed in verses 5–8.
+6. **The reader's entire perspective on faith must be corrected.** The book must challenge the assumption that faith is primarily a religious resource activated for prayer or desired outcomes. It must investigate who the person is in relation to faith and why an understanding of nature changes the understanding of life, walk and relationship with God. Practical significance and victorious living must be developed doctrinally, not reduced to motivational encouragement.
+7. **The literary and intellectual ambition applies to the whole work.** The author expects research, reasoning, scriptural depth, doctrinal clarity, strong examples, pedagogical progression and accomplished prose. This is not a request for inflated length or impressive-sounding declarations. It is a demand that the book genuinely teaches and that the reader can follow, understand, recognize and retain the argument.
+
+## 16.2 The distinction between real being and substantial nature must remain visible
+
+The two principal G5287 definitions must not be collapsed into one vague phrase:
+
+### 2.A.1 — A substance, real being
+
+This line of investigation challenges the assumption that faith is simply an activity performed by a person, a religious resource activated by a person, or an instrument used to obtain something from God.
+
+The exposition must distinguish:
+- a person using faith;
+- a person expressing faith;
+- a person exercising faith;
+- faith investigated as the person's underlying reality and identity.
+
+The reader must understand why “being” changes the question. The question is no longer only what a person does when exercising faith, but what the person is in relation to God's Design. The author's expression “faith is who you are” must be explained in its stated doctrinal sense and developed through the lexical evidence and Scripture. Do not claim that Hebrews 11:1 grammar by itself literally identifies faith as a human person; distinguish the author's doctrinal synthesis from a direct grammatical statement.
+
+### 2.B — The substantial quality, nature, of a person or thing
+
+This is a central lexical foundation, not an optional implication. The actual words “the substantial quality, nature, of a person or thing” must be presented and treated as the definition states them.
+
+The exposition must make clear why this directs the investigation toward the actual nature of the person. It must develop the questions that naturally arise:
+- What is the nature of the person?
+- What was humanity created to be?
+- What does it mean to be made in God's image and likeness?
+- What is the relationship between original Design and participation in divine nature?
+- How does this understanding affect the meaning and practice of the Christian life?
+
+These questions arise from the author's identified lexical foundation; they are not unrelated additions. Chapter 1 must open them and establish why they matter. Part II undertakes their fuller investigation.
+
+## 16.3 The root study must be broad, meaningful and disciplined
+
+The author expects the reader to examine faith through the supplied language of foundation, establishment, stability, continuity, support, identity and character—not merely to read “hypostasis means substance” and move on.
+
+For G2476, the writing must give serious attention to:
+- causing or making to stand;
+- placing, putting or setting;
+- making firm, fixing and establishing;
+- causing a person or thing to keep its place;
+- keeping something intact;
+- establishing a thing and causing it to stand;
+- upholding or sustaining the authority or force of anything;
+- standing immovable and firm;
+- continuing safe and sound, standing unharmed, ready or prepared;
+- being of a steadfast mind;
+- being of a quality that does not hesitate or waver.
+
+The entry's weighing/balance sense must remain visible when the complete entry is reproduced. Its presence does not authorize forcing it into the doctrinal argument where lexical and contextual evidence do not warrant that application.
+
+For G5259, explain the supplied spatial and relational applications, including “under,” “beneath,” and the agency or means expressed with verbs. Do not reduce the entry to a simplistic slogan.
+
+The root entries must be presented, understood and connected to the compound. The writer must also maintain the scholarly distinction that a root's full semantic range does not automatically become the meaning of every occurrence of the compound. Etymology informs the investigation; the compound's own entry and the context of its biblical occurrence must also be examined. This control strengthens the argument; it must never be used to dismiss the author's requested root study.
+
+## 16.4 The complete nine-movement pedagogical architecture for Chapter 1
+
+The following nine movements are preserved from the Word document as the **primary reader-journey architecture**. They describe the progression through which the reader is to be taught. The thirteen mandatory application points in Section 12 are a verification checklist; they do not replace these nine movements or authorize turning the chapter into thirteen disconnected sections.
+
+**Central argument:** Faith must be investigated as *hypostasis*: the underlying support, foundation, real being and substantial nature of a person or thing. This investigation challenges the reduction of faith to an occasional religious action and opens the scriptural inquiry into humanity's nature by Design.
+
+### Movement 1 — The full lexical evidence
+
+Introduce Hebrews 11:1 and identify *hypostasis*. Present the complete G5287 entry in the exact hierarchy supplied. Present the complete G2476 and G5259 root entries in their supplied full forms and screenshot arrangement before beginning commentary on them. The reader must see the evidence first. No interpretive commentary should interrupt or precede the required full lexical presentations.
+
+### Movement 2 — The compound and its foundational force
+
+Examine *hypo* and *histēmi*. Develop the supplied meanings of under, by, placing, making to stand, establishing, fixing, sustaining, standing firm and steadfastness. Explain how the compound's foundation/support language informs the investigation. Do not claim that all root glosses automatically apply to every occurrence of the compound.
+
+### Movement 3 — Real being: 2.A.1
+
+Develop “a substance, real being” as a central argument. Investigate faith as identity and real being, not simply as an activity performed by a person. Explain what “the real human being” means in the author's framework and why this leads beyond the fallen condition to the human being in God's original Design. Keep lexical definition, scriptural testimony and doctrinal synthesis distinguishable.
+
+### Movement 4 — Substantial quality and nature: 2.B
+
+Give the nature definition its full weight. Establish why the doctrine of faith is an investigation of the actual nature of the person. Introduce Genesis 1:26–28 and 2 Peter 1:4 as essential scriptural testimony. Explain why these passages are necessary to the investigation without prematurely taking over Part II.
+
+### Movement 5 — Character, establishment and steadfastness
+
+Develop G5287's character language and the related G2476 meanings concerning firmness, courage, resolution, steadfastness, not hesitating and not wavering. Explain their relationship to the nature and character being investigated. Do not leave these as a detached list of attractive words; show their place in the overall lexical and doctrinal argument.
+
+### Movement 6 — Hebrews 11:1 in its full declaration
+
+Examine *pistis*, *hypostasis* and *elenchos*. Explain the sentence accurately, including the distinction between faith and the things hoped for. Address both clauses of Hebrews 11:1. Do not allow the reference to hope to reduce faith to a hoped-for result, nor allow the author's nature thesis to erase the verse's full grammatical construction.
+
+### Movement 7 — Other biblical uses of *hypostasis*
+
+Examine Hebrews 1:3 and Hebrews 3:14. Explain the contextual use of the same Greek noun and its different English renderings, without confusing their grammar or meanings. Hebrews 1:3's rendering “person” and Hebrews 3:14's rendering “confidence” are relevant evidence, but neither occurrence should be treated as an automatic dictionary definition of Hebrews 11:1.
+
+### Movement 8 — Faith and the question of Design
+
+Bring the lexical argument into meaningful contact with the scriptural testimony of Genesis 1:26–28 and 2 Peter 1:4. Explain why the nature of the human being cannot be separated from a serious investigation of faith. Develop the connection with care, respecting the distinction between what the passages directly state and the author's cumulative doctrinal synthesis.
+
+### Movement 9 — Conclusion
+
+Consolidate what the reader has learned, establish the importance of understanding faith in relation to nature, and prepare the transition to Chapter 2's distinct investigation of *pistis*. Do not begin teaching Chapter 2 prematurely.
+
+This nine-movement architecture is a proposed preliminary plan, not authorization to draft the full chapter. It must be submitted to the author and approved before manuscript development.
+
+## 16.5 The literary dimensions every chapter must work through
+
+The chapter must work at several levels simultaneously. These dimensions are not separate boxes to tick mechanically; they describe the combined experience the reader should receive.
+
+| Dimension | What the reader should experience |
+|---|---|
+| Lexical | The reader encounters and understands the original-language evidence. |
+| Epistemological | The reader sees how the evidence builds a body of knowledge. |
+| Scriptural | The reader understands the biblical testimony in context. |
+| Doctrinal | The reader sees the relationship between the evidence and the doctrine. |
+| Explanatory | Difficult ideas become understandable without being oversimplified. |
+| Illustrative | Examples make important concepts tangible and memorable. |
+| Literary | The chapter is compelling, coherent and enjoyable to read. |
+| Transformative | The reader's understanding of faith is genuinely challenged and developed. |
+
+### Scripture presentation is part of the teaching
+
+The author explicitly expects actual biblical verses, highlighted quotations and good presentation. A central passage should be presented clearly, with its translation identified, followed by meaningful exposition. Scripture must not be buried inside a paragraph or merely attached as a reference after a doctrinal claim.
+
+Genesis 1:26–28 must not be reduced to the phrase “man was made in God's image.” Engage the passage and explain image, likeness, creation, blessing and dominion to the extent appropriate to the chapter.
+
+Second Peter 1:4 must not be quoted only for the phrase “divine nature.” Engage the surrounding argument in 2 Peter 1:2–8, including promises, divine power, knowledge, corruption, participation in divine nature and the qualities Peter develops.
+
+Substantial writing means more meaning, evidence, explanation and intellectual development—not more words for their own sake.
+
+## 16.6 The four evidence and reasoning layers must remain distinguishable
+
+| Layer | What it establishes |
+|---|---|
+| Lexical evidence | What the supplied Greek entries actually say. |
+| Etymological investigation | What the roots and compound formation contribute to understanding the term. |
+| Scriptural exegesis | What the biblical passage says in its own grammar and context. |
+| Doctrinal synthesis | How the lexical and scriptural evidence contributes to the Doctrine of Faith. |
+
+For example, Hebrews 1:3 uses *hypostasis* in a context in which the KJV translates it as “person.” That matters because the AV list for G5287 records “person” as a rendering. But do not simply transfer the entire meaning of Hebrews 1:3 into Hebrews 11:1 and declare that the latter grammatically says “faith is a person.” The author's argument about faith as real being must be developed through the full evidence and the wider scriptural framework.
+
+Likewise, the roots provide important language about standing, placing, establishing and supporting. Show how these meanings inform the investigation without claiming that every gloss automatically belongs to every occurrence of the compound.
+
+This distinction is not a restriction on the author's doctrine. It is the means by which the doctrine is established with intellectual integrity.
+
+## 16.7 The complete failure analysis that must guide future writing
+
+The earlier writing failed in the following specific ways. These are not merely historical observations; each is a control against recurrence:
+
+1. The lexical definition was treated as a short introductory reference rather than the primary body of evidence. The complete material and its hierarchy were not presented before interpretation.
+2. G2476 was underdeveloped and treated too narrowly, despite the extensive supplied definitions concerning establishment, sustaining, firmness, quality and steadfastness.
+3. G5287 2.A.1 was not given its proper significance. “A substance, real being” should have been a major point of development, not one item in a list.
+4. G5287 2.B was not made the doctrinal centre it needs to be. “The substantial quality, nature, of a person or thing” is explicitly in the definition and must not be treated as something to discover or append later.
+5. The challenge to the conventional conception of faith was insufficiently understood. The author's point is not merely that faith is more than prayer; prayer-centred treatments can miss the more fundamental question of what faith is in relation to the person.
+6. The lexical argument was not adequately connected to God's Design. Genesis 1:26–28 and 2 Peter 1:4 belong in the central doctrinal development, not as occasional supporting references.
+7. The literary ambition was not met. A technically correct but thin chapter is insufficient; the work must be researched, taught, argued, illustrated and written at a high level.
+8. The whole-book scope of the instructions was not understood. Chapter 1 is the first application, but coherence, depth, progression and doctrinal integrity govern every Part and every chapter.
+
+## 16.8 The ten practical writing rules, retained as explicit controls
+
+1. **No writing ahead of the approved scope.** Each chapter begins with a detailed preliminary plan, which the author reviews and approves.
+2. **No selective presentation of source material.** When a complete lexical entry or supplied hierarchy is required, it appears in full before its exposition.
+3. **No unexplained definitions.** Every important definition must be examined and connected to the argument.
+4. **No unsupported doctrinal announcements.** Establish the evidence and reasoning before stating the conclusion.
+5. **No disconnected Scripture lists.** Biblical passages must be developed in context and connected to the chapter's central question.
+6. **No repetition disguised as depth.** Each section must contribute something new to the reader's understanding.
+7. **No generic treatments of faith.** Follow the book's governing thesis; do not drift into conventional faith-as-technique material.
+8. **No premature treatment of later chapters.** Establish necessary connections without taking over work assigned to another Part.
+9. **No thin manuscripts.** The depth of each chapter must be proportionate to the intellectual work required.
+10. **No assumption that preliminary approval approves the manuscript.** The author reviews the completed chapter separately before it is accepted.
+
+## 16.9 The intended transformation of the reader
+
+The reader must move beyond the assumption that faith is simply believing, praying, trusting for an outcome or exercising a religious ability. The investigation begins with *hypostasis* and its full lexical evidence: underlying support, foundation, real being, substantial nature, establishment and steadfast character.
+
+From there, the book investigates faith in relation to the actual nature of the human being. The question is no longer merely what a person does when exercising faith, but what the person is by God's Design. Genesis 1:26–28 and 2 Peter 1:4 become essential because they address humanity's creation in God's image and likeness and participation in divine nature.
+
+Part I establishes the meaning and knowledge foundation of faith. Part II investigates the nature that this foundation brings into view. Part III develops justification and redemption in relation to the restoration of God's Design and glory. The entire work must be one connected argument, with substantial lexical research, careful scriptural exposition, rigorous doctrinal reasoning, powerful examples and mature literary development.
+
+The intended result is not simply that the reader knows more definitions of faith. It is that the reader comes to understand faith, human nature, God's Design and restoration through a coherent doctrinal foundation that the reader had not previously been taught to see in this way.
+
+“Powerful” must never mean exaggerating, overstating a Greek definition, forcing a verse to say more than its context establishes, or substituting grand language for proof. The power of the book must come from the strength of its evidence, the originality and coherence of its doctrinal development, the clarity of its teaching and the quality of its writing.
+
+## 16.10 Lexical presentation order and preservation rule
+
+For Chapter 1, the complete renderings must be placed before commentary, following the author's supplied screenshots and source arrangement. The working sequence for the full presentation is:
+
+1. G5287 — *hypostasis*, including its compact dictionary definition, AV rendering count and complete numbered/lettered hierarchy.
+2. G2476 — *histēmi*, including its compact dictionary definition, AV rendering count and complete extended senses.
+3. G5259 — *hypo*, including its compact dictionary definition, AV rendering count and supplied “by, under” rendering.
+
+The author-supplied original wording, nesting, numbering, letter labels, subentries and lexical details must be retained. Do not silently normalize, simplify, reorder or omit any part of the supplied entry in the evidence presentation. Explanatory prose may clarify the source, but must not overwrite it. If a source transcription is unclear, flag it for verification rather than silently repairing it.
+
+The full lexical presentation is followed by the exposition in the nine movements above. The presentation itself is pedagogical: first the reader sees the complete evidence and its internal relationships; then the writer teaches the reader how to understand it.
+
+---
+
+## 17. Non-loss guarantee for future revisions
+
+This Markdown reference must never be made shorter or simpler at the cost of authorial content, explanatory depth, pedagogical sequence, examples, distinctions, or practical direction contained in the Word document **Author's Additional Guide Notes — Version 2**.
+
+Future revisions must follow these rules:
+
+- Treat the Word document as a source of substantive authorial content, not merely as a summary to be mined for selected points.
+- Preserve every distinct instruction, explanation, distinction, example, question, pedagogical movement, failure analysis and quality expectation.
+- An idea is not preserved merely because a short heading or checklist mentions the same topic. Preserve its explanation, rationale, relationship to other ideas and consequence for the writing.
+- Where the Markdown reorganizes material, retain the original teaching sequence as an explicit architecture or cross-reference.
+- Add operational detail without replacing the author's original explanatory depth.
+- Do not delete repeated material when the repetition serves a different function—for example, explaining the doctrine, setting a pedagogical sequence and establishing a quality-control rule.
+- When a later instruction changes an earlier one, document the change explicitly with its source and obtain author direction where the relationship is unclear. Do not silently erase the earlier record.
+- Before any future update, compare the proposed Markdown against the Word reference and this preservation addendum. Confirm that no distinct content or pedagogical aspect has been lost.
+- The Markdown may be longer, clearer and more operational than the Word document. It must never be less complete.
+
+**Controlling principle: improve the Markdown above the Word document in organization, precision, usability and completeness—but never below it in any content, explanatory depth, pedagogical aspect or authorial intent.**
+
 ---
 
 ## Document maintenance
@@ -629,5 +855,5 @@ Part I establishes the knowledge foundation. Part II investigates nature and Des
 This is a living major reference document. Any future amendment must preserve the author's stated doctrine, distinguish new instructions from existing ones, and remain consistent with the governing framework. Do not overwrite or weaken an explicit authorial instruction merely to simplify the document. When instructions appear to conflict, identify the conflict and seek the author's decision.
 
 **Related governing reference:** `00_THE_DOCTRINE_OF_FAITH_GOVERNING_FRAMEWORK.md`  
-**Related supplementary reference:** Author's Additional Guide Notes — Version 2, incorporated into the governing reference framework.  
+**Related supplementary reference:** Author's Additional Guide Notes — Version 2 (Word), whose explanatory and pedagogical content is preserved and expanded in Sections 3 and 16.  
 **Primary application:** Part I, Chapter 1 — Faith as Hypostasis.
