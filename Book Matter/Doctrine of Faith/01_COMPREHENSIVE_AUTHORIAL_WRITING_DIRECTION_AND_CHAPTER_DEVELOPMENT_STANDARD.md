@@ -10,6 +10,18 @@
 
 ---
 
+## Approved Book I chapter architecture
+
+The approved seven-chapter structural blueprint for *The Doctrine of Faith — Book I* is maintained separately in:
+
+`02_THE_DOCTRINE_OF_FAITH_BOOK_I_MASTER_CHAPTER_ARCHITECTURE.md`
+
+That document records the approved three-Part, seven-chapter progression, each chapter's purpose and scope, required scriptural and lexical movements, chapter boundaries, transitions, whole-book dependency map, evidence architecture and approval workflow. Apply it together with this authorial writing standard and the governing framework. It does not supersede either document: the governing framework remains the controlling doctrinal authority, and this standard remains the major authorial and chapter-development reference.
+
+Architecture approval is not approval of a chapter plan or manuscript. Follow the separate chapter-planning, author-approval, manuscript-review and manuscript-approval gates specified in the Master Chapter Architecture.
+
+---
+
 # 1. Why this document exists
 
 This is a major reference for the writing of *The Doctrine of Faith*. It records the author's substantive expectations about the book's thesis, its lexical and etymological foundations, its scriptural reasoning, its epistemological purpose, its literary quality and the required method of chapter development.
