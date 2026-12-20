@@ -547,7 +547,7 @@ The preliminary architecture must include the following movements, refined into 
 
 1. Establish Hebrews 11:1 and identify the English translation relationship: *pistis* (faith), *hypostasis* (substance), and *elenchos* (evidence).
 2. Present the complete supplied G5287 entry in the exact hierarchy, before commentary.
-3. Present the complete supplied G5259 and G2476 entries in the required arrangement, before commentary on them.
+3. Present the complete supplied G2476 and G5259 entries in the screenshot sequence and required arrangement, before commentary on them.
 4. Explain the compound and investigate the roots, with particular attention to the rich meanings of G2476.
 5. Develop the foundation/support and establishment dimensions without treating etymology as a substitute for contextual meaning.
 6. Give substantial treatment to **2.A.1 — “a substance, real being.”**
@@ -829,6 +829,57 @@ The author-supplied original wording, nesting, numbering, letter labels, subentr
 The full lexical presentation is followed by the exposition in the nine movements above. The presentation itself is pedagogical: first the reader sees the complete evidence and its internal relationships; then the writer teaches the reader how to understand it.
 
 ---
+
+
+## 16.11 The author's complete instruction as the originating authorial record
+
+The following preserves the author's complete substantive instruction that occasioned Author's Additional Guide Notes — Version 2. It is retained as a primary authorial record so that later summaries or operational reorganizations cannot displace the full scope and emphasis of the original direction.
+
+> No you will first place the renderings as in the screenshots...before you go ahead to mention or explain or comment on them in the areas that you want to use them, in addition there is so much in "g2476. ἵστημι histēmi; a prolonged form of a primary στάω staō (of the same meaning, and used for it in certain tenses); to stand (transitively or intransitively), used in various applications (literally or figuratively): — abide, appoint, bring, continue, covenant, establish, hold up, lay, present, set (up), stanch, stand (by, forth, still, up).
+>
+> AV (158) - stand 116, set 11, establish 5, stand still 4, stand by 3, misc 17, vr stand 2;
+>
+> to cause or make to stand, to place, put, set
+>
+> to bid to stand by, [set up]
+>
+> in the presence of others, in the midst, before judges, before members of the Sanhedrin;
+>
+> to place
+>
+> to make firm, fix establish - 2a. to cause a person or a thing to keep his or its place, 3. to establish a thing, cause it to stand to uphold or sustain the authority or force of anything..."
+>
+> "of quality, one who does not hesitate, does not waiver'', these are actual definitions that reinforce the study of faith, its nature and character and entire framing under hypostasis etymology -
+>
+> "g5259. ὑπό hypo; a primary preposition; under, i.e. (with the genitive case) of place (beneath), or with verbs (the agency or means, through); (with the accusative case) of place (whither (underneath) or where (below) or time (when (at)): — among, by, from, in, of, under, with. In the comparative, it retains the same general applications, especially of inferior position or condition, and specially, covertly or moderately.
+>
+> AV (230) - of 116, by 42, under 48, with 14, in 1, not tr 6, misc 3;
+>
+> by, under" - so the etymological studies forms the basis for the epistemological aspects of the program (knowledge base ) - and what definitions are picked up from the full word hypostasis and the way it is presented is very important - you have consistently failed at that even though I have presented it to you
+>
+> "g5287. ὑπόστασις hypostasis; from a compound of 5259 and 2476; a setting under (support), i.e. (figuratively) concretely, essence, or abstractly, assurance (objectively or subjectively): — confidence, confident, person, substance.
+>
+> AV (5) - confidence 2, confident 1, person 1, substance 1;
+>
+> a setting or placing under
+>
+> thing put under, substructure, foundation
+>
+> that which has foundation, is firm
+>
+> that which has actual existence
+>
+> a substance, real being
+>
+> the substantial quality, nature, of a person or thing
+>
+> the steadfastness of mind, firmness, courage, resolution
+>
+> confidence, firm trust, assurance"
+>
+> and given a screenshot of the arrangement - this definition presents faith as a person, not a hope... a real being and there's a lot to write about this to correct the perspective so that a reader completely learns about faith he right way....faith is not a prayer, or something you need to have when you pray... faith is who you are... its your real you - real you means the one made in the image and likeness of God, not the fallen one... the one that is a partaker of the divine nature... (make sure you use actual biblical verses and highlight quotations and good presentations) - that is 2.A.1 definition, and 2.B "the substantial quality, nature, of a person or thing" the substantial quality or nature of a person or thing: meaning the actual nature of a person - the doctrine of faith is the doctrine of our actual nature: Genesis 1:26-28 / 2 Peter 1:4 - this are my expectations - this is supposed to be one of the most powerful books written- substantial and powerful, etymologically powerful, knowledge base, powerful examples and other aspects that make a book like this the best and worth the read - not a scanty, book that is scattered at the level of presentation and disconnected at the level of explanations and facts etc.... I have provided alot for you to write this book... more than I have for any other book.....make this the author's additional guide notes version 2 and add it to the reference channel.
+
+**Preservation note:** This is the author's source instruction, not a substitute for the full lexical source presentations in Section 4. The complete G5287, G2476 and G5259 entries remain separately documented there for accurate scholarly presentation.
 
 ## 17. Non-loss guarantee for future revisions
 
