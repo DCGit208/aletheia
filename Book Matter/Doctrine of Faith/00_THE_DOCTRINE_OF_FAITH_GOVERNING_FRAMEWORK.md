@@ -571,3 +571,326 @@ The governing intellectual movement of Book I is:
 # FAITH → NATURE → DESIGN → GLORY → JUSTIFICATION → REDEMPTION → RESTORATION → ONENESS
 
 This is the architecture that governs the writing of the entire book.
+
+
+---
+
+# AUTHOR'S ADDITIONAL GUIDE NOTES — VERSION 2
+## Part I, Chapter 1 — Faith as Hypostasis
+**Author:** Dr. Coach Achu Gustave  
+**Status:** Additional authorial direction for chapter development  
+**Relationship to this framework:** These notes expand and make explicit the author's required lexical presentation, epistemological method, doctrinal emphasis and literary expectations for Chapter 1. They do not replace the governing framework above; they are to be read as binding additional direction for the development of the chapter.
+
+## 1. THE ORDER OF PRESENTATION IS MANDATORY
+
+The lexical material must be presented to the reader **before** the chapter comments on it, interprets it, selects particular meanings from it or draws doctrinal conclusions from it.
+
+The chapter must not begin by announcing what hypostasis proves and then introduce fragments of the definition as support. Nor should the author select a few convenient glosses, paraphrase them, and leave the reader unable to see the full lexical foundation.
+
+The required order is:
+
+1. Introduce Hebrews 11:1 and identify the Greek word translated “substance” as ὑπόστασις (*hypostasis*), Strong's G5287.
+2. Present the complete G5287 entry and its full lexical renderings in the arrangement supplied below.
+3. Present the two roots identified by the entry: G5259 (*hypo*) and G2476 (*histēmi*), including their supplied dictionary renderings.
+4. Present and explain the compound relationship and the meanings that the author intends the reader to examine.
+5. Only after the complete lexical presentation, begin the exposition of the definitions and their implications for faith.
+6. Connect the lexical foundation to the scriptural testimony of humanity's creation in God's image and likeness and participation in divine nature.
+7. Develop the chapter's argument as one connected epistemological foundation for the Doctrine of Faith.
+
+The complete renderings are not an appendix to be mentioned after the explanation. They are the primary knowledge base for the explanation. Their placement, hierarchy and sequence matter.
+
+## 2. THE COMPLETE G5287 PRESENTATION — HYPOSTASIS
+
+The chapter must reproduce the following lexical material before interpreting it. Preserve its hierarchy and sequence, including the lettered and numbered sub-definitions.
+
+### ὑπόστασις — STRONG'S NUMBER: G5287
+
+**Dictionary Definition**
+
+**g5287. ὑπόστασις hypostasis;** from a compound of 5259 and 2476; a setting under (support), i.e. (figuratively) concretely, essence, or abstractly, assurance (objectively or subjectively): — confidence, confident, person, substance.
+
+**AV (5)** — confidence 2, confident 1, person 1, substance 1;
+
+1. a setting or placing under  
+   A. thing put under, sub-structure, foundation
+
+2. that which has foundation, is firm  
+   A. that which has actual existence  
+      1. a substance, real being  
+   B. the substantial quality, nature, of a person or thing  
+   C. the steadfastness of mind, firmness, courage, resolution  
+      1. confidence, firm trust, assurance
+
+This presentation must be visually clear and faithful to the source. Do not flatten the hierarchy into a single paragraph. Do not remove the distinction between the numbered meanings and their subordinate lettered and numbered entries. In particular, preserve the relationship shown in the supplied arrangement:
+
+- **2.A.1 — “a substance, real being.”**
+- **2.B — “the substantial quality, nature, of a person or thing.”**
+- **2.C — “the steadfastness of mind, firmness, courage, resolution.”**
+- **2.C.1 — “confidence, firm trust, assurance.”**
+
+The reader must be able to see that these are actual renderings in the supplied entry, and how they are arranged, before the author explains their significance.
+
+## 3. THE TWO ROOT ENTRIES MUST ALSO BE PRESENTED IN FULL
+
+The entry for G5287 identifies a compound of G5259 and G2476. The chapter must therefore examine both roots. It is not sufficient to mention the root numbers and move immediately to a brief gloss. The supplied entries contain a substantial body of language relevant to the author's investigation.
+
+### G5259 — ὑπό (*hypo*)
+
+**Dictionary Definition**
+
+**g5259. ὑπό hypo;** a primary preposition; under, i.e. (with the genitive case) of place (beneath), or with verbs (the agency or means, through); (with the accusative case) of place (whither (underneath) or where (below) or time (when (at)): — among, by, from, in, of, under, with. In the comparative, it retains the same general applications, especially of inferior position or condition, and specially, covertly or moderately.
+
+**AV (230)** — of 116, by 42, under 48, with 14, in 1, not tr 6, misc 3;
+
+**Supplied concise rendering:** by, under.
+
+The explanation must not reduce *hypo* to the English word “under” without examining the full entry. Its spatial relationship, its use with verbs to express agency or means, its genitive and accusative constructions, and the range of renderings supplied in the entry all belong to the lexical presentation. The chapter must explain the significance of “under” and “by” in the compound without pretending that every listed prepositional use is automatically active in every occurrence of *hypostasis*.
+
+### G2476 — ἵστημι (*histēmi*)
+
+**Dictionary Definition**
+
+**g2476. ἵστημι histēmi;** a prolonged form of a primary στάω *staō* (of the same meaning, and used for it in certain tenses); to stand (transitively or intransitively), used in various applications (literally or figuratively): — abide, appoint, bring, continue, covenant, establish, hold up, lay, present, set (up), stanch, stand (by, forth, still, up). Compare 5087.
+
+**AV (158)** — stand 116, set 11, establish 5, stand still 4, stand by 3, misc 17, vr stand 2;
+
+1. to cause or make to stand, to place, put, set  
+   A. to bid to stand by, [set up]  
+      1. in the presence of others, in the midst, before judges, before members of the Sanhedrin;  
+      2. to place  
+   B. to make firm, fix, establish  
+      1. to cause a person or a thing to keep his or its place  
+      2. to stand, be kept intact (of family, a kingdom), to escape in safety  
+      3. to establish a thing, cause it to stand  
+         a. to uphold or sustain the authority or force of anything  
+   C. to set or place in a balance  
+      1. to weigh: money to one (because in very early times before the introduction of coinage, the metals used to be weighed)  
+2. to stand  
+   A. to stand by or near  
+      1. to stop, stand still, to stand immovable, stand firm  
+         a. of the foundation of a building  
+   B. to stand  
+      1. continue safe and sound, stand unharmed, to stand ready or prepared  
+      2. to be of a steadfast mind  
+      3. of quality, one who does not hesitate, does not waiver
+
+The supplied screenshot ends during the continuation of the entry. The final visible wording is “of quality, one who does not hesitate, does not waiver.” Do not invent further wording beyond what the author has supplied. If a fuller source entry is later consulted, any additional text must be identified and verified before inclusion.
+
+## 4. THE G2476 DEFINITIONS ARE SUBSTANTIVE TO THE AUTHOR'S ARGUMENT
+
+The root *histēmi* must not be treated as a token etymological footnote. The author specifically directs that the following definitions be examined as substantive elements in the study of faith:
+
+### 4.1 “To cause or make to stand, to place, put, set”
+
+This definition opens the question of what is placed, established or made to stand. In the compound *hypostasis*, it must be considered alongside *hypo* (“under,” and in the supplied entry also “by”) and the G5287 rendering “a setting under (support).”
+
+The author intends this to establish the foundational force of faith: faith is not a casual religious accessory or something a person can make light of. The study must present faith as foundational to the person's life and walk. It must investigate faith as the underlying reality that defines identity and nature, not as an occasional activity activated only when a person prays or faces a difficulty.
+
+The chapter must develop this argument carefully. It should show how the lexical presentation leads to the author's doctrinal question; it must not merely assert that the etymology by itself proves every subsequent doctrinal conclusion.
+
+### 4.2 “To make firm, fix, establish”
+
+The chapter must give full attention to this definition and its subordinate meanings:
+
+- “to cause a person or a thing to keep his or its place”;
+- “to stand, be kept intact”;
+- “to establish a thing, cause it to stand”;
+- “to uphold or sustain the authority or force of anything.”
+
+These renderings reinforce the study of faith as that which establishes, sustains and gives stability. The author wants the reader to understand the consequence of treating faith as foundational to the person: it concerns what establishes the person's state, what sustains that state, and what enables the person to stand in the identity and nature intended by God.
+
+Do not turn this into a generic motivational discussion about perseverance. The focus is the substantial and defining character of faith.
+
+### 4.3 “To stop, stand still, to stand immovable, stand firm”
+
+The entry includes the phrase “of the foundation of a building.” This must be retained and explained in relation to the foundation/substructure language already present in G5287.
+
+The exposition should make the relationship intelligible: the lexical field includes foundation, standing, firmness and the condition of remaining established. The chapter should use this to deepen the reader's understanding of why faith cannot be reduced to a momentary feeling, an isolated prayer practice or a temporary response to circumstances.
+
+### 4.4 “To be of a steadfast mind”
+
+This wording must be included in the exposition, while maintaining the distinction between the lexical root entry and the complete compound entry. The G5287 definition independently includes “the steadfastness of mind, firmness, courage, resolution,” and its subordinate rendering “confidence, firm trust, assurance.”
+
+The chapter should show how the root and compound entries reinforce related dimensions of firmness and steadfastness, without collapsing their separate dictionary structures.
+
+### 4.5 “Of quality, one who does not hesitate, does not waiver”
+
+This is an especially important rendering in the author's intended argument. It must not be overlooked or treated as a decorative final phrase.
+
+The chapter must examine its emphasis on quality and character: one who does not hesitate, one who does not waver. This belongs to the study of faith's nature and character. It supports the author's expectation that the reader should understand faith not merely as a thing one does, but in relation to the quality and established character of the person.
+
+The exact supplied spelling is “waiver”; in polished explanatory prose, the ordinary verb is “waver.” If quoting the source, preserve the source wording; if paraphrasing, use correct standard spelling without silently altering the quotation.
+
+## 5. THE COMPOUND MUST BE EXAMINED AS A KNOWLEDGE FOUNDATION
+
+The author requires the etymological study of *hypostasis* to form part of the epistemological foundation—the knowledge base—of the Doctrine of Faith.
+
+The compound is identified as coming from G5259 and G2476. The chapter must present the root entries, then investigate how the lexical material informs the full term:
+
+- G5259: under; by; the relation of beneath, agency or means in the constructions described by the entry.
+- G2476: to stand; to cause or make to stand; to place; to make firm; to fix; to establish; to uphold or sustain; to stand immovable or firm; to be steadfast; to be of a quality that does not hesitate or waver.
+- G5287: a setting under (support); substructure or foundation; that which has foundation and is firm; actual existence; substance or real being; the substantial quality or nature of a person or thing; steadfastness, firmness, courage, resolution, confidence, firm trust and assurance.
+
+The chapter must not simply place these lists next to one another and leave the reader to make the connection. It must explain the compound's foundational image and the relationship between the root renderings and the full-word entry. At the same time, it must distinguish lexical evidence from contextual interpretation: the roots illuminate the compound's formation and the supplied dictionary entry, but the chapter must not claim that every sense of each root is necessarily carried into every use of the compound.
+
+The author's central purpose is to show that the full lexical material provides a substantial basis for investigating faith as underlying reality, real being, nature, identity, establishment and character.
+
+## 6. THE TWO DEFINITIONS THAT MUST GOVERN THE DOCTRINAL DEVELOPMENT
+
+The author has identified two definitions in the G5287 hierarchy as particularly important. They must receive full, separate and connected treatment.
+
+### 6.1 G5287, 2.A.1 — “a substance, real being”
+
+This rendering must be developed as a major doctrinal turning point.
+
+The reader must be made to confront the difference between faith as something a person occasionally does and faith as real being. The author's intended thesis is that faith is not a prayer, a prayer technique, an instrument a person remembers to use when praying, or a temporary possession summoned when a need arises.
+
+**Faith is who you are. Faith concerns your real being.**
+
+The author intends the reader to understand “real you” in relation to the person made in the image and likeness of God—not merely the fallen condition or the identity formed by the consequences of the Fall. This is why the discussion must move into the scriptural testimony of creation and participation in divine nature.
+
+The chapter must develop the author's statement that the lexical presentation points to faith as a person, not a hope. The argument must be carefully articulated: Hebrews 11:1 refers to things hoped for, but the author's doctrinal point is that faith itself is not to be reduced to hope or to the hoped-for object. The chapter must distinguish the grammatical objects and descriptions in the verse from the author's conclusion about the identity and real being associated with faith.
+
+The AV list for G5287 records “person” as one of the KJV renderings of the word in its five occurrences. The chapter may examine the scriptural occurrence behind that rendering, especially Hebrews 1:3, but must not claim that the English gloss “person” automatically makes every occurrence of *hypostasis* mean “a person.” The author's doctrinal thesis that faith is real being must be developed through the complete lexical and scriptural argument, not through an unsupported transfer of one contextual translation into another.
+
+### 6.2 G5287, 2.B — “the substantial quality, nature, of a person or thing”
+
+This is central to the book's doctrine and must not be relegated to a secondary gloss or presented as a conclusion the reader is expected to infer.
+
+The definition explicitly names the substantial quality and nature of a person or thing. The chapter must therefore give the reader a full explanation of what it means to speak of the actual nature of a person.
+
+The governing doctrinal proposition is:
+
+**The doctrine of faith is the doctrine of our actual nature.**
+
+The chapter must explain why the nature definition is indispensable to the investigation. It is the bridge from the lexical foundation in Part I to the investigation of God's Design in Part II.
+
+The scriptural foundations to be brought into this discussion are:
+
+> “And God said, Let us make man in our image, after our likeness: and let them have dominion...” — Genesis 1:26, KJV
+
+> “So God created man in his own image, in the image of God created he him; male and female created he them.” — Genesis 1:27, KJV
+
+> “And God blessed them, and God said unto them, Be fruitful, and multiply, and replenish the earth, and subdue it: and have dominion...” — Genesis 1:28, KJV
+
+And:
+
+> “Whereby are given unto us exceeding great and precious promises: that by these ye might be partakers of the divine nature, having escaped the corruption that is in the world through lust.” — 2 Peter 1:4, KJV
+
+These passages must be developed, not merely listed. Genesis 1:26–28 establishes the creation account and the original Design. 2 Peter 1:4 expressly speaks of partaking of divine nature. Their relationship is central to the author's argument about what the substantial quality or nature of the person means in the Doctrine of Faith.
+
+The chapter must not prematurely write the whole of Part II. It must establish the question and provide the reader with a clear, compelling reason why the next stage of the book investigates creation, divine nature and the believer's state.
+
+## 7. FAITH MUST NOT BE PRESENTED AS A PRAYER ACTIVITY OR TECHNIQUE
+
+The chapter must explicitly correct the restricted and inadequate perspective that faith is something a person needs to “have” only when praying, asking God for something, facing a challenge or trying to obtain a result.
+
+The author's doctrinal position is that faith is not an occasional religious action. It is not synonymous with prayer. It is not a tool that becomes relevant only at the moment of petition. It is not a technique for producing outcomes.
+
+The book must teach the reader to investigate faith as the person's underlying reality, identity, nature and state. Prayer, believing, confidence and other expressions must not be confused with the full doctrine of faith.
+
+This correction must be argued with substance and scriptural support. Avoid caricaturing the reader or conventional Christian practice. Explain the conceptual difference between faith as an activity and faith as nature, and show why the distinction changes the reader's understanding of identity, the Christian walk and victorious living.
+
+## 8. THE SCRIPTURAL ARGUMENT MUST BE POWERFUL, CONNECTED AND SUBSTANTIVE
+
+The chapter must not stop after reproducing definitions. Its purpose is to teach the reader how to understand faith through the lexical and scriptural foundation.
+
+The following biblical foundations must be engaged in a coherent progression:
+
+### 8.1 Hebrews 11:1 — The foundational declaration
+
+Quote the KJV accurately:
+
+> “Now faith is the substance of things hoped for, the evidence of things not seen.” — Hebrews 11:1, KJV
+
+Identify the Greek terms relevant to the sentence:
+
+- πίστις (*pistis*) — rendered “faith”;
+- ὑπόστασις (*hypostasis*) — rendered “substance”;
+- ἔλεγχος (*elenchos*) — rendered “evidence.”
+
+Explain the relationship between the English translation and the Greek terms before drawing doctrinal implications. Treat both clauses as part of the complete declaration. The chapter's special focus is *hypostasis*, but *elenchos* must not be omitted or misrepresented.
+
+The chapter must distinguish “things hoped for” from the identity and meaning of faith itself. It must not allow the word “hope” in the verse to turn faith into a hoped-for outcome.
+
+### 8.2 Hebrews 1:3 — The rendering “person” and the Son's relation to the Father
+
+Examine the KJV wording:
+
+> “Who being the brightness of his glory, and the express image of his person, and upholding all things by the word of his power...” — Hebrews 1:3, KJV
+
+The Greek word translated “person” in this verse is a form of *hypostasis*. The verse also uses *charaktēr* for “express image.” This occurrence is relevant to the AV rendering “person” listed under G5287 and should be examined accurately.
+
+Do not claim that Hebrews 1:3 is a dictionary definition of Hebrews 11:1, or that the grammar and referents of the two passages are identical. Its contribution is to show another significant scriptural use of the same noun and to provide a contextual basis for examining the “person” rendering. The chapter must explain what the verse says about the Son and the Father's hypostasis without casually transferring its full statement to every believer or to every occurrence of the noun.
+
+### 8.3 Hebrews 3:14 — The rendering “confidence”
+
+Examine the KJV wording:
+
+> “For we are made partakers of Christ, if we hold the beginning of our confidence stedfast unto the end;” — Hebrews 3:14, KJV
+
+This occurrence demonstrates the confidence rendering in a distinct context. It must be considered alongside the G5287 lexical entry, which includes confidence, firm trust and assurance.
+
+The chapter must not use this occurrence to erase the “substance” rendering in Hebrews 11:1. Nor should it ignore the confidence dimension because the chapter's central argument emphasizes real being and nature. Explain the context and the way the same noun functions in the passage.
+
+### 8.4 Genesis 1:26–28 and 2 Peter 1:4 — Nature and Design
+
+The chapter must begin to direct the reader from the lexical definition of the substantial nature of a person to the biblical account of humanity's nature by Design.
+
+Genesis 1:26–28 and 2 Peter 1:4 are not incidental illustrations. They are foundational scriptural witnesses for the doctrine that faith concerns the person's actual nature and that humanity's original Design is connected to God's image and likeness and participation in divine nature.
+
+The chapter must make the connection intelligible while reserving the full exposition of these passages for the appropriate development in Part II.
+
+## 9. THE AUTHOR'S REQUIRED DOCTRINAL MOVEMENT
+
+The chapter must build a connected argument in this order:
+
+1. **The reader encounters the full lexical presentation.** The reader sees G5287, including its hierarchy, before being told what to conclude from it.
+2. **The reader encounters the roots.** G5259 and G2476 are presented in full, with special attention to the substantial range of G2476.
+3. **The compound is examined.** The reader understands why “a setting under (support),” foundation, standing, placing, establishing, making firm and sustaining are relevant to the investigation.
+4. **Real being is examined.** G5287, 2.A.1 (“a substance, real being”) raises the question of faith as identity and real being, not merely religious action or hope.
+5. **Nature is examined.** G5287, 2.B (“the substantial quality, nature, of a person or thing”) establishes the central question of the person's actual nature.
+6. **Character and steadfastness are examined.** The G5287 and G2476 renderings concerning firmness, courage, resolution, steadfastness, not hesitating and not wavering are developed as dimensions of the lexical study.
+7. **The complete Hebrews 11:1 declaration is examined.** The relationship of *pistis*, *hypostasis* and *elenchos* is made clear.
+8. **Other scriptural uses are considered accurately.** Hebrews 1:3 and Hebrews 3:14 contribute their distinct contextual evidence without being confused with Hebrews 11:1.
+9. **The question of Design is opened.** Genesis 1:26–28 and 2 Peter 1:4 bring the lexical investigation into contact with the scriptural testimony about humanity's created nature and participation in divine nature.
+10. **The chapter establishes the need for the next inquiry.** The reader understands why the Doctrine of Faith is an investigation of nature, not merely a manual on how to believe, pray or obtain desired outcomes.
+
+This is the intellectual and pedagogical movement. Do not rearrange it into a collection of unrelated mini-topics.
+
+## 10. LITERARY AND RESEARCH EXPECTATIONS FOR THE CHAPTER
+
+This is intended to be one of the most substantial and powerful books written on the Doctrine of Faith. Chapter 1 must reflect that ambition in its research, reasoning, literary quality and teaching.
+
+The chapter must be:
+
+- **Etymologically substantial:** the reader sees and understands the complete supplied entries and the significance of their language.
+- **Epistemologically coherent:** the lexical foundation becomes a connected knowledge base rather than disconnected definitions.
+- **Scripturally grounded:** every major doctrinal claim is supported and developed through actual biblical passages, accurately quoted and properly contextualized.
+- **Doctrinally clear:** the distinction between faith as nature and faith as an occasional activity is unmistakable.
+- **Pedagogically complete:** technical terms, lexical relationships and doctrinal implications are explained so the reader can follow the argument.
+- **Literarily compelling:** the chapter has a strong opening, sustained development, meaningful transitions, carefully chosen illustrations and a conclusion that advances the book.
+- **Substantive rather than inflated:** length must come from real explanation, evidence, analysis and teaching—not repetition, padding or scattered proof-texts.
+
+The book must not be scanty, fragmented, repetitive or disconnected at the level of explanation. Do not write a brief devotional article and label it a chapter. Do not provide an outline where the author expects developed prose. Do not leave major definitions unexplained. Do not announce a doctrinal conclusion before the reader has been given the evidence and reasoning needed to understand it.
+
+Use strong, accurate biblical quotations with clear visual presentation. Quotations should be set apart where this improves readability, followed by substantial exposition explaining their relevance. Use examples only when they illuminate the actual argument and do not replace scriptural reasoning.
+
+## 11. NON-NEGOTIABLE CONTROLS
+
+1. Present the complete lexical renderings first; explain them afterwards.
+2. Preserve the supplied hierarchy of G5287.
+3. Present G5259 and G2476, not merely their Strong's numbers.
+4. Do not omit the extensive G2476 material on placing, establishing, making firm, sustaining, standing firm, steadfastness and quality.
+5. Give full attention to G5287, 2.A.1 (“a substance, real being”).
+6. Give central and explicit attention to G5287, 2.B (“the substantial quality, nature, of a person or thing”).
+7. Develop the author's thesis that faith concerns who the person is—not merely what the person does when praying.
+8. Connect the doctrine to humanity made in God's image and likeness and to participation in divine nature.
+9. Use actual biblical verses and accurate, clearly identified quotations.
+10. Keep the distinctions between lexical entry, etymological analysis, contextual exegesis and doctrinal synthesis clear.
+11. Do not make the chapter a scattered treatment of unrelated faith themes.
+12. Do not write the full chapter until the author has reviewed and approved the preliminary chapter plan, in accordance with the mandatory chapter-development workflow.
+13. After preliminary approval, write the full manuscript strictly within the approved scope; preliminary approval is not approval of the completed manuscript.
+14. Do not proceed to the next chapter until the current chapter manuscript has been reviewed and approved.
+
+**Controlling authorial expectation:** The reader must finish Chapter 1 with a materially different and well-founded understanding of faith. The reader must have encountered the full lexical evidence, understood why *hypostasis* directs the inquiry toward real being and the substantial nature of a person, seen how the roots reinforce the study of foundation, establishment, firmness and character, and understood why Scripture's testimony about creation and divine nature is indispensable to the Doctrine of Faith.
