@@ -1153,3 +1153,61 @@ The following matrix records where the substantive teaching and pedagogical elem
 A topic is not considered preserved merely because its name appears in the matrix or a heading. The explanatory material in the corresponding section must remain present: the example, the reasoning, the questions, the relationship between propositions, the pedagogical purpose and the practical consequence. Any future revision that removes or compresses these elements must be treated as a content regression and rejected.
 
 **Non-loss status:** This addendum restores the specifically identified explanatory and pedagogical material that had been compressed in earlier Markdown versions. The Word source remains the controlling comparison source. A future change must be audited against both the complete source and this expanded preservation record before it can be described as non-loss.
+
+
+## 18.17 Verbatim Scripture, source references and lexical-order reconciliation
+
+This section restores and accounts for the specific source elements on page 7 of the 18-page Word document that were not yet represented verbatim in the Markdown. These are preserved as source material, not paraphrased or replaced.
+
+### A. The four biblical quotations exactly as reproduced in the Word source
+
+**Genesis 1:26, KJV**
+
+> “And God said, Let us make man in our image, after our likeness...” — Genesis 1:26, KJV
+
+**Genesis 1:27, KJV**
+
+> “So God created man in his own image, in the image of God created he him...” — Genesis 1:27, KJV
+
+**Genesis 1:28, KJV**
+
+> “And God blessed them, and God said unto them, Be fruitful, and multiply... and have dominion...” — Genesis 1:28, KJV
+
+**2 Peter 1:4, KJV**
+
+> “Whereby are given unto us exceeding great and precious promises: that by these ye might be partakers of the divine nature...” — 2 Peter 1:4, KJV
+
+The ellipses above are retained exactly as they appear in the Word source's displayed quotations. They indicate that the source presents selected portions of the verses, not that the ellipses are part of the biblical text. When the chapter manuscript is written, the author’s requirement to use actual biblical verses must be fulfilled by presenting the complete relevant verse text where appropriate, clearly identifying the translation, while retaining these source quotations as the exact wording originally supplied.
+
+### B. The two embedded reference labels preserved from the Word source
+
+The Word source places the following reference labels in the Genesis and 2 Peter discussion. They are retained here so that neither reference artifact disappears in conversion:
+
+1. **“La scienza può escludere l’esistenza di Dio? - Le Scienze”**  
+   Domain displayed in the Word source: `lescienze.it`  
+   Source placement: immediately under the heading “The original Design,” before the Genesis 1:26–28 quotations.
+
+2. **“How do later Gentile views of "the Word" in John 1 differ from the original Jewish-Christian understanding, and what are the theological implications? - Theology - Christian Forums at Crosswalk”**  
+   Domain displayed in the Word source: `forums.crosswalk.com`  
+   Source placement: immediately under the heading “Participation in divine nature,” before the 2 Peter 1:4 quotation.
+
+The extracted Word text exposes these titles and domains but does not expose their full hyperlink destinations. No URL is guessed or reconstructed here. The original DOCX hyperlink metadata remains the authority for recovering the exact destinations if the author wants the links restored as clickable references. These are recorded as embedded research/reference artifacts, not treated as doctrinal authorities or as proof of the book's claims. Their presence, labels, domains and placement are now explicitly accounted for.
+
+### C. Lexical presentation-order discrepancy: source record and controlling instruction
+
+The Word source contains more than one lexical sequence. The discrepancy must remain visible in the editorial record rather than being silently normalized:
+
+- **Word source, page 1 — reproduced author instruction:** the text introduces the G2476 (*histēmi*) entry first, then G5259 (*hypo*), and then G5287 (*hypostasis*).
+- **Word source, page 13 — Chapter 1 Movement 1:** the preliminary architecture says to present the complete G5287 entry first, followed by G5259 and G2476.
+- **This Markdown, Section 4:** the lexical reference entries are organized as G5287, G5259, G2476 for convenient reference and full-entry preservation.
+- **This Markdown, Section 16.10:** the operational Chapter 1 presentation sequence is G5287, G2476, G5259, recorded as the screenshot sequence specified in the author's subsequent direction.
+
+These sequences serve different purposes in the source: page 1 reproduces the order in which the author's message supplied the root entries before the compound entry; page 13 gives a chapter movement order; Section 16.10 records the specific screenshot-based presentation order for the actual Chapter 1 lexical display. They are not to be conflated.
+
+**Controlling instruction for the Chapter 1 manuscript:** use the screenshot presentation sequence recorded in Section 16.10 — **G5287 (*hypostasis*) → G2476 (*histēmi*) → G5259 (*hypo*)** — and present each complete rendering before commentary. This is the operational order for the reader-facing lexical display. The other source sequences remain documented above for audit and are not deleted or misrepresented as though the Word document contained only one order.
+
+If the author supplies or identifies a different screenshot sequence in a later instruction, that explicit instruction supersedes the operational sequence, and the change must be recorded rather than silently made.
+
+### D. Audit conclusion for these restored elements
+
+The four selected KJV quotations are now present verbatim as printed in the Word source. Both embedded reference labels, their displayed domains and their positions in the source discussion are recorded. The lexical-order conflict is explicitly documented, with the Chapter 1 operational order identified and the other source sequences retained for traceability. No unavailable hyperlink destination has been invented.
