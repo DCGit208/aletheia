@@ -1217,4 +1217,4 @@ If the author supplies or identifies a different screenshot sequence in a later 
 
 ### D. Audit conclusion for these restored elements
 
-The four selected KJV quotations are now present verbatim as printed in the Word source. Both embedded reference labels, their displayed domains and their positions in the source discussion are recorded. The lexical-order conflict is explicitly documented, with the Chapter 1 operational order identified and the other source sequences retained for traceability. No unavailable hyperlink destination has been invented.
+The four selected KJV quotation excerpts are now present verbatim, including the source's ellipses and references. Both embedded reference labels, their displayed domains, their positions, and all four hyperlink targets found in the DOCX relationship metadata are recorded. The lexical-order conflict is explicitly documented, with the Chapter 1 operational order identified and the other source sequences retained for traceability. No hyperlink target has been guessed.
