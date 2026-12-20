@@ -1191,7 +1191,14 @@ The Word source places the following reference labels in the Genesis and 2 Peter
    Domain displayed in the Word source: `forums.crosswalk.com`  
    Source placement: immediately under the heading “Participation in divine nature,” before the 2 Peter 1:4 quotation.
 
-The extracted Word text exposes these titles and domains but does not expose their full hyperlink destinations. No URL is guessed or reconstructed here. The original DOCX hyperlink metadata remains the authority for recovering the exact destinations if the author wants the links restored as clickable references. These are recorded as embedded research/reference artifacts, not treated as doctrinal authorities or as proof of the book's claims. Their presence, labels, domains and placement are now explicitly accounted for.
+The DOCX hyperlink metadata was inspected in addition to the extracted text. It contains two distinct hyperlink targets for each reference: the title text links to an OpenAI-hosted inline-image resource, while the displayed domain text links to the external article/forum page. The source destinations are preserved below exactly as stored in the DOCX:
+
+- **Le Scienze title/image hyperlink:** `https://images.openai.com/static-rsc-4/U1gUcsSkhXqmA3zKuMUJVWW_PUmfgMNU8tOlzWoJnj7FdQpuou8w__6K_nen1R5a9tot1MSydZpa9WLZL1Gp08k3MpXBzcudhTfn04-ZxVKyHUTbFyexdYE-CUfWu2z_S-QLYHis-950llFg3RR34uyWr0u6Vqwu-LNDyWDvOmU?purpose=inline`
+- **Le Scienze external page:** `https://www.lescienze.it/news/2020/01/08/news/origine_universo_leggi_natura_scienza_esistenza_dio-4654400/?utm_source=chatgpt.com`
+- **Crosswalk title/image hyperlink:** `https://images.openai.com/static-rsc-4/j252vnYoU485hX5jVnG_LQZG4BpwS_xMy9m-JcJfXIzxx9VbJZNKzvFJziwvdJxunDpvNYyVXnFp6jndL_DEGkbgX9gVWVqWwLLiMYlFwHNzJKOZbkJasHqVZtLEkefbRYffvukGZT5VH-jvfm1Ao9muuLS57T5x3xiacE7FyQ4?purpose=inline`
+- **Crosswalk forum page:** `https://forums.crosswalk.com/t/how-do-later-gentile-views-of-the-word-in-john-1-differ-from-the-original-jewish-christian-understanding-and-what-are-the-theological-implications/3345?utm_source=chatgpt.com`
+
+The two OpenAI-hosted image-resource URLs are retained as source hyperlink metadata for completeness; they should not be mistaken for the external articles themselves. The Le Scienze and Crosswalk page URLs are the substantive external destinations. These are embedded research/reference artifacts, not doctrinal authorities or proof of the book's claims. Their labels, domains, destinations and placement are now explicitly accounted for.
 
 ### C. Lexical presentation-order discrepancy: source record and controlling instruction
 
