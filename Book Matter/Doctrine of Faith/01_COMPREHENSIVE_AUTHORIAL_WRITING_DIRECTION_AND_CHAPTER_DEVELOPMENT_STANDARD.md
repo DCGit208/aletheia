@@ -606,12 +606,13 @@ The preliminary architecture must include the following movements, refined into 
 5. Develop the foundation/support and establishment dimensions without treating etymology as a substitute for contextual meaning.
 6. Give substantial treatment to **2.A.1 — “a substance, real being.”**
 7. Give substantial treatment to **2.B — “the substantial quality, nature, of a person or thing.”**
-8. Develop the character dimension in 2.C and the related G2476 language concerning firmness, courage, resolution, steadfastness and not wavering.
-9. Examine Hebrews 11:1 as a complete declaration, including *elenchos* and the relationship to things hoped for and things not seen.
-10. Examine Hebrews 1:3 and Hebrews 3:14 as other contextual uses of *hypostasis*, maintaining grammatical and contextual distinctions.
-11. Bring the lexical investigation into meaningful contact with Genesis 1:26–28 and 2 Peter 1:4.
-12. Explain why the doctrine of faith must investigate the actual nature and state of the person, rather than reducing faith to prayer or an occasional religious action.
-13. Conclude by consolidating what Chapter 1 has established and prepare the reader for the distinct investigation of *pistis* in Chapter 2.
+8. State and develop the controlling proposition: **the doctrine of faith is the doctrine of our actual nature.** Do not leave this conclusion implicit, defer it to the final paragraphs, or reduce it to a passing slogan. Show how it arises from the relationship between 2.A.1 and 2.B and why it governs the chapter's investigation.
+9. Bring Genesis 1:26–28 and 2 Peter 1:4 into the central argument as the two foundational scriptural witnesses named by the author. Explain their distinct contributions—creation and original Design; participation in divine nature—and why they are considered together. Chapter 1 establishes their necessity; Part II develops the full nature inquiry.
+10. Develop the character dimension in 2.C and the related G2476 language concerning firmness, courage, resolution, steadfastness and not wavering.
+11. Examine Hebrews 11:1 as a complete declaration, including *elenchos* and the relationship to things hoped for and things not seen.
+12. Examine Hebrews 1:3 and Hebrews 3:14 as other contextual uses of *hypostasis*, maintaining grammatical and contextual distinctions.
+13. Explain why the doctrine of faith must investigate the actual nature and state of the person, rather than reducing faith to prayer or an occasional religious action.
+14. Conclude by consolidating what Chapter 1 has established and prepare the reader for the distinct investigation of *pistis* in Chapter 2.
 
 This architecture must be presented to the author for approval before the full chapter manuscript is written.
 
@@ -784,9 +785,9 @@ Examine *pistis*, *hypostasis* and *elenchos*. Explain the sentence accurately, 
 
 Examine Hebrews 1:3 and Hebrews 3:14. Explain the contextual use of the same Greek noun and its different English renderings, without confusing their grammar or meanings. Hebrews 1:3's rendering “person” and Hebrews 3:14's rendering “confidence” are relevant evidence, but neither occurrence should be treated as an automatic dictionary definition of Hebrews 11:1.
 
-### Movement 8 — Faith and the question of Design
+### Movement 8 — Scriptural synthesis and the question of Design
 
-Bring the lexical argument into meaningful contact with the scriptural testimony of Genesis 1:26–28 and 2 Peter 1:4. Explain why the nature of the human being cannot be separated from a serious investigation of faith. Develop the connection with care, respecting the distinction between what the passages directly state and the author's cumulative doctrinal synthesis.
+Having already established the central proposition in Movement 4, now develop its scriptural grounding and show how the lexical argument comes into meaningful contact with Genesis 1:26–28 and 2 Peter 1:4. Explain why the nature of the human being cannot be separated from a serious investigation of faith. Make clear how Genesis supplies the creation and original-Design witness and Peter supplies the participation-in-divine-nature witness. This movement deepens and substantiates the central proposition; it must not be written as though the proposition is first introduced here or postponed until the conclusion. Respect the distinction between what the passages directly state and the author's cumulative doctrinal synthesis.
 
 ### Movement 9 — Conclusion
 
